@@ -1,8 +1,7 @@
 
-Development Management: for this project we choose to use Github as our version control system. What that means for you is that we have an online management system that empowers you, our client, to view our progress as work to achieve the goals set by each phase.
+Development Management: for this project we choose to use Github as our version control system. The benefit here is that we have an online management system that empowers unhindered observance of our progress as we work to achieve the goals set by each phase.
 
-Just tell me what it means:
-We realize that tracing through the code we add to the project repository isn't exactly the most desirable way of keeping track of progress. Keeping this in mind we have created a wiki page for you, the client, that will allow you to quickly see the relationships between what we are doing and what you expect from us during each phase of development.
+The reality of tech jargon can sometimes dissuade some from paying attention to detail and leaves the desire of just tell me what it mean. For those we realize that tracing through the code we add to the project repository isn't exactly the most desirable way of keeping track of progress. Keeping this in mind we have created a wiki page for public view that will provide a timely feedback loop as well as present the relationships between what we are doing and what is expected of us during each phase of development.
 
 The way that we have chosen to structure the information is as follows:
 
