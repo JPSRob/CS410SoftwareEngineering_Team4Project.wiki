@@ -11,6 +11,13 @@ Things to be thinking about: Adding fuel selection to the user profile creation 
 Continued to use (//stuff for JSON) and (classes used for loading) as well as (created class for value calculation). 
 
 # Contributions
+
+## Name: Charlotte (Message View)
+Title: Project Manager
+### Push Listing (content, date, tag) 
+* Load Screen Message 03.28.2015 edc3328 
+* Struct for Saving  03.15.2015 d2ee542 
+
 ## Name: Jonathan (Value Calculation)
 Title: Lead Programmer
 ###Push Listing (date, content, tag)  
@@ -30,11 +37,6 @@ Title: Team Programmer
 * Saving Functionality 03.26.2015 d2ee542 
 * Saving 03.25.2015 d2ee542 
  
-## Name: Charlotte (Message View)
-Title: Project Manager
-### Push Listing (content, date, tag) 
-* Load Screen Message 03.28.2015 edc3328 
-* Struct for Saving  03.15.2015 d2ee542 
 
 # Success Rate
 * Week 1: 100% 
