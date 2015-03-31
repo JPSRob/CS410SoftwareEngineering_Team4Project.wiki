@@ -11,8 +11,8 @@ Things to be thinking about: Adding fuel selection to the user profile creation 
 Continued to use (//stuff for JSON) and (classes used for loading) as well as (created class for value calculation). 
 
 # Contributions
-## Name: ### Jonathan 
-## Task: ### Value Calculation 
+## Name: Jonathan 
+## Task: Value Calculation 
 ###Push Listing (content, date, tag)  
 Completed  feature 03.26.2015 179d648 
 Support Files 03.22.2015 4118954 
@@ -24,7 +24,7 @@ Bug Fix 03.13.2015 b5584cf
  
 ## Name: Justin
 ## Task: Loading, Saving
-## Push Listing (content, date, tag) 
+### Push Listing (content, date, tag) 
 Load Profile functionality 03.30.2015 aaf08e8 
 Profile Screen bug fix 03.30.2015 c6e1ae5 
 Saving Functionality 03.26.2015 d2ee542 
@@ -32,7 +32,7 @@ Saving 03.25.2015 d2ee542
  
 ## Name: Charlotte 
 ## Task: Message View  
-## Push Listing (content, date, tag) 
+### Push Listing (content, date, tag) 
 Load Screen Message 03.28.2015 edc3328 
 Struct for Saving  03.15.2015 d2ee542 
 
