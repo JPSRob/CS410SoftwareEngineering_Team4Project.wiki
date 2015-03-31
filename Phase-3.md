@@ -14,5 +14,6 @@ Continued to use (//stuff for JSON) and (classes used for loading) as well as (c
 
 
 # Success Rate
-* Week 1: Jonathan [100], Justin[75], Charlotte [60] 
-* Week 2: Jonathan [in progress], Justin [in progress], Charlotte Rose [in progress]
+* Week 1: 100% 
+* Week 2: 96%
+* Week 3: 100%
