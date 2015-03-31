@@ -8,7 +8,7 @@ Being that the Android Studio IDE was the dominant and encouraged IDE we choose 
 # Contributions
 During this phase the main screen was created and the decision was made to use a free hosted website (insert website name here) for our Price information. Using JSON string the information was retrieved from the parent site and relayed to the application. 
 
-## Name: Jonathan (//task for this iteration)
+## Name: Jonathan (//task for iteration)
 Title: Lead Programmer
 ###Push Listing (date, content, tag)  
 *************SUDO LISTIGS
@@ -20,7 +20,7 @@ Title: Lead Programmer
 *  Features  03.15.2015  6a79920 
 *  Bug Fix  03.13.2015 b5584cf 
  
-## Name: Justin (Loading, Saving)
+## Name: Justin (//task for iteration)
 Title: Team Programmer 
 ### Push Listing (content, date, tag) 
 * Load Profile functionality 03.30.2015 aaf08e8 
@@ -28,11 +28,11 @@ Title: Team Programmer
 * Saving Functionality 03.26.2015 d2ee542 
 * Saving 03.25.2015 d2ee542 
  
-## Name: Charlotte (Message View)
+## Name: Charlotte (task for iteration)
 Title: Team Programmer
 ### Push Listing (content, date, tag) 
 * Load Screen Message 03.28.2015 edc3328 
 * Struct for Saving  03.15.2015 d2ee542 
 
 # Success Rate
-During this phase we were able to complete and deliver a product which satisfied all requirements of the client group. 
+//What we accomplished 
