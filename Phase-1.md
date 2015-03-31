@@ -17,6 +17,7 @@ Title: Project Manager
 * Saving Functionality 03.26.2015 d2ee542 
 * Saving 03.25.2015 d2ee542 
 
+
 ## Name: Jonathan (//task for iteration)
 Title: Lead Programmer
 ###Push Listing (date, content, tag)  
@@ -29,12 +30,14 @@ Title: Lead Programmer
 *  Features  03.15.2015  6a79920 
 *  Bug Fix  03.13.2015 b5584cf 
  
+
 ## Name: Phillip (//task for iteration)
 *************SUDO LISTIGS
 Title: Team Programmer
 ### Push Listing (content, date, tag) 
 * Load Screen Message 03.28.2015 edc3328 
 * Struct for Saving  03.15.2015 d2ee542 
+
  
 ## Name: Charlotte (//task for iteration)
 *************SUDO LISTIGS
