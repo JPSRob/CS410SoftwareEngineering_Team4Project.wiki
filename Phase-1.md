@@ -9,13 +9,11 @@ Being that the Android Studio IDE was the dominant and encouraged IDE we choose 
 During this phase the main screen was created and the decision was made to use a free hosted website (insert website name here) for our Price information. Using JSON string the information was retrieved from the parent site and relayed to the application. 
 
 ## Name: Justin (//task for iteration)
-*************SUDO LISTIGS
 Title: Project Manager 
-### Push Listing (content, date, tag) 
+*************SUDO LISTIGS
+### ### Push Listing (content, date, tag) 
 * Load Profile functionality 03.30.2015 aaf08e8 
 * Profile Screen bug fix 03.30.2015 c6e1ae5 
-* Saving Functionality 03.26.2015 d2ee542 
-* Saving 03.25.2015 d2ee542 
 
 
 ## Name: Jonathan (//task for iteration)
