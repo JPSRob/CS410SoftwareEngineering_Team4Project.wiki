@@ -11,9 +11,9 @@ Things to be thinking about: Adding fuel selection to the user profile creation 
 Continued to use (//stuff for JSON) and (classes used for loading) as well as (created class for value calculation). 
 
 # Contributions
-## Name: Jonathan 
-## Task: Value Calculation 
-## Push Listing (content, date, tag)  
+## Name: ###Jonathan 
+## Task: ###Value Calculation 
+###Push Listing (content, date, tag)  
 Completed  feature 03.26.2015 179d648 
 Support Files 03.22.2015 4118954 
 Features 03.22.2015 3afafec 
