@@ -21,6 +21,7 @@ Title: Lead Programmer
 *  Bug Fix  03.13.2015 b5584cf 
  
 ## Name: Justin (//task for iteration)
+*************SUDO LISTIGS
 Title: Team Programmer 
 ### Push Listing (content, date, tag) 
 * Load Profile functionality 03.30.2015 aaf08e8 
@@ -29,6 +30,7 @@ Title: Team Programmer
 * Saving 03.25.2015 d2ee542 
  
 ## Name: Charlotte (//task for iteration)
+*************SUDO LISTIGS
 Title: Team Programmer
 ### Push Listing (content, date, tag) 
 * Load Screen Message 03.28.2015 edc3328 
