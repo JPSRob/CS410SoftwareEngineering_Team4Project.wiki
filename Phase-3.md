@@ -1,4 +1,4 @@
-### [Home](https://github.com/JPSRob/CS410SoftwareEngineering_Team4Project/tree/master/GasApp)
+### [Home](https://github.com/JPSRob/CS410SoftwareEngineering_Team4Project/wiki)
 
 Things to be thinking about: Adding fuel selection to the user profile creation screen, color schemes, and potential design improvements. 
 
