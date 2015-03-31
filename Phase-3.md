@@ -12,14 +12,14 @@ Continued to use (//stuff for JSON) and (classes used for loading) as well as (c
 
 # Contributions
 ## Name: Jonathan (Value Calculation)
-###Push Listing (content, date, tag)  
-Completed  feature 03.26.2015 179d648 
-Support Files 03.22.2015 4118954 
-Features 03.22.2015 3afafec 
-Bug, UI Fix 03.22.2015 0ef9258 
-Citations 03.15.2015 e9b6ef7 
-Features 03.15.2015 6a79920 
-Bug Fix 03.13.2015 b5584cf 
+###Push Listing (date, content, tag)  
+03.26.2015  Completed  feature  179d648 
+03.22.2015  Support Files       4118954 
+03.22.2015  Features            3afafec 
+03.22.2015  Bug, UI Fix         0ef9258 
+03.15.2015  Citations           e9b6ef7 
+03.15.2015  Features            6a79920 
+03.13.2015  Bug Fix             b5584cf 
  
 ## Name: Justin (Loading, Saving)
 ### Push Listing (content, date, tag) 
