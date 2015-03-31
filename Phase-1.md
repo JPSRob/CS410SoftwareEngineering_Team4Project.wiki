@@ -11,12 +11,12 @@ During this phase the main screen was created and the decision was made to use a
 ## Name: Justin (//task for iteration)
 Title: Project Manager 
 *************SUDO LISTIGS
-### ### Push Listing (content, date, tag) 
+### Push Listing (content, date, tag) 
 * Load Profile functionality 03.30.2015 aaf08e8 
 * Profile Screen bug fix 03.30.2015 c6e1ae5 
 
 
-## Name: Jonathan (//task for iteration)
+## Jonathan (//task for iteration)
 Title: Lead Programmer
 ###Push Listing (date, content, tag)  
 *************SUDO LISTIGS
@@ -29,7 +29,7 @@ Title: Lead Programmer
 *  Bug Fix  03.13.2015 b5584cf 
  
 
-## Name: Phillip (//task for iteration)
+## Phillip (//task for iteration)
 *************SUDO LISTIGS
 Title: Team Programmer
 ### Push Listing (content, date, tag) 
@@ -37,7 +37,7 @@ Title: Team Programmer
 * Struct for Saving  03.15.2015 d2ee542 
 
  
-## Name: Charlotte (//task for iteration)
+## Charlotte (//task for iteration)
 *************SUDO LISTIGS
 Title: Team Programmer
 ### Push Listing (content, date, tag) 
