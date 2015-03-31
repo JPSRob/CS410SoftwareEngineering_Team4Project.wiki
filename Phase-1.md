@@ -6,12 +6,6 @@ During this phase of the process our assigned task from the client involved requ
 Being that the Android Studio IDE was the dominant and encouraged IDE we choose to use it for our development. 
 
 # Contributions
-### [Home](https://github.com/JPSRob/CS410SoftwareEngineering_Team4Project/wiki)
-
-Things to be thinking about: Adding fuel selection to the user profile creation screen, color schemes, and potential design improvements. 
-
-# Contributions
-
 During this phase the main screen was created and the decision was made to use a free hosted website (insert website name here) for our Price information. Using JSON string the information was retrieved from the parent site and relayed to the application. 
 
 ## Name: Jonathan (//task for this iteration)
