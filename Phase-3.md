@@ -12,6 +12,7 @@ Continued to use (//stuff for JSON) and (classes used for loading) as well as (c
 
 # Contributions
 ## Name: Jonathan (Value Calculation)
+Title: Lead Programmer
 ###Push Listing (date, content, tag)  
 *  Completed  feature 03.26.2015 179d648 
 *  Support Files   03.22.2015   118954 
@@ -22,6 +23,7 @@ Continued to use (//stuff for JSON) and (classes used for loading) as well as (c
 *  Bug Fix  03.13.2015 b5584cf 
  
 ## Name: Justin (Loading, Saving)
+Title: Team Programmer 
 ### Push Listing (content, date, tag) 
 * Load Profile functionality 03.30.2015 aaf08e8 
 * Profile Screen bug fix 03.30.2015 c6e1ae5 
@@ -29,6 +31,7 @@ Continued to use (//stuff for JSON) and (classes used for loading) as well as (c
 * Saving 03.25.2015 d2ee542 
  
 ## Name: Charlotte (Message View)
+Title: Project Manager
 ### Push Listing (content, date, tag) 
 * Load Screen Message 03.28.2015 edc3328 
 * Struct for Saving  03.15.2015 d2ee542 
