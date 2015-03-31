@@ -1,6 +1,6 @@
 ### [Home](https://github.com/JPSRob/CS410SoftwareEngineering_Team4Project/wiki)
 # Goals
-During this phase of the process our assigned task from the client involved requirement elicitation as well as a general discussion for the direction of the product. 
+//Need written objectives and goals from PM 
  
 # Resources
 Being that the Android Studio IDE was the dominant and encouraged IDE we choose to use it for our development. 
@@ -21,6 +21,7 @@ Title: Lead Programmer
 *  Bug Fix  03.13.2015 b5584cf 
  
 ## Name: Justin (//task for iteration)
+*************SUDO LISTIGS
 Title: Team Programmer 
 ### Push Listing (content, date, tag) 
 * Load Profile functionality 03.30.2015 aaf08e8 
@@ -29,6 +30,7 @@ Title: Team Programmer
 * Saving 03.25.2015 d2ee542 
  
 ## Name: Charlotte (//task for iteration)
+*************SUDO LISTIGS
 Title: Team Programmer
 ### Push Listing (content, date, tag) 
 * Load Screen Message 03.28.2015 edc3328 
