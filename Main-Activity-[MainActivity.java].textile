@@ -1,7 +1,7 @@
 EXTENDS LIST ACTIVITY
 
 //OVERVIEW
-
+This is the primary activity of CheapAss Gas and is able to make JSON calls to our gas API in order to get information and use this information to populate a sorted list of gas stations. In addition, this activity joins the functionality both the Load Profile and Save Profile activities together.
 
 
 
