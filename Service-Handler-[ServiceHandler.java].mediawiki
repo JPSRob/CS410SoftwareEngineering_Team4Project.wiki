@@ -1,0 +1,15 @@
+//OVERVIEW
+
+
+
+
+//FUNCTIONS
+    public String makeServiceCall(String url, int method)
+    public String makeServiceCall(String url, int method,
+                                  List<NameValuePair> params)
+
+
+//CLASS VARIABLES
+   static String response = null;
+   public final static int GET = 1;
+   public final static int POST = 2;
