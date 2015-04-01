@@ -5,8 +5,8 @@
 CLASS VARIABLES
 
 //VALUE
-    double mpgValue = 0.1;
-    double tankSize = 11.5;
+    double mpgValue = 0.1
+    double tankSize = 11.5
 
 //JSON
     private String firstPart = "http://api.mygasfeed.com/stations/radius/";
