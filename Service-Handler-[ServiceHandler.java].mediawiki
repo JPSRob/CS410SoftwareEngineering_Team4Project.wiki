@@ -1,4 +1,5 @@
 //OVERVIEW
+This ServiceHandler class handles GET/POST request using HTTP. This allows us to make JSON requests by passing in parameters relevant to the URL used by our gas API.
 
 
 
