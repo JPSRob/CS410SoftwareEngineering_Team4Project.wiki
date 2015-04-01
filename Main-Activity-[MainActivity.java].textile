@@ -4,11 +4,11 @@
 
 CLASS VARIABLES
 
-//VALUE
+//VALUE CALCULATION
     double mpgValue = 0.1
     double tankSize = 11.5
 
-//JSON
+//JSON CALLS
     private String firstPart = "http://api.mygasfeed.com/stations/radius/";
     private String secondPart = "/reg/price/ik3c9jau1p.json?";
     double latitude = 0.0;
