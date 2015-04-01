@@ -1,19 +1,38 @@
+EXTENDS LIST ACTIVITY
+
+//OVERVIEW
 
 
 
 
-CLASS VARIABLES
+//FUNCTIONS
+    protected void onCreate(Bundle savedInstanceState)
+    public void loadProfileClick(View v)
+    public void generateClick(View v)
+    public boolean onCreateOptionsMenu(Menu menu)
+    public boolean onOptionsItemSelected(MenuItem item)
+    private void makeJSONCall()
+    double getValue(String distance, String price)
+
+    
+//INNER CLASSES
+    private class GetContacts extends AsyncTask<Void, Void, Void>
+       protected void onPreExecute()
+       protected Void doInBackground(Void... params)
+       protected void onPostExecute(Void result)
+
+////////CLASS VARIABLES//////
 
 //VALUE CALCULATION
-    double mpgValue = 0.1
-    double tankSize = 11.5
+    double mpgValue
+    double tankSize
 
 //JSON CALLS
-    private String firstPart = "http://api.mygasfeed.com/stations/radius/";
-    private String secondPart = "/reg/price/ik3c9jau1p.json?";
-    double latitude = 0.0;
-    double longitude = 0.0;
-    private GPSTracker gps;
+    private String firstPart
+    private String secondPart
+    double latitude 
+    double longitude 
+    private GPSTracker gps
 
 //JSON Node labels
     private static final String TAG_STATUS = "status";
@@ -54,15 +73,18 @@ CLASS VARIABLES
 
 
 //ERROR HANDLING
-    private String testError = "TEST";
-    private Boolean JSONFail = false;
-    private int numTries;
-    private Boolean AlertFinished = false;
+    private String testError
+    private Boolean JSONFail
+    private int numTries
+    private Boolean AlertFinished
 
 //SORTING VALUES
     String sortKey = TAG_STATIONS_REG_PRICE;
     String priceKey = TAG_STATIONS_REG_PRICE;
 
 //CONTAINERS
-    JSONArray stations = null;
+    JSONArray stations
     ArrayList<Map<String, String>> stationList;
+
+//OTHER
+    private Runnable jsonRunnable
